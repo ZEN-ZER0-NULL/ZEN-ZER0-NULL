@@ -9,47 +9,7 @@
   <circle cx="1010" cy="78" r="7" fill="none" stroke="#cba6f7" stroke-width="3"/>
   <path d="M0 282 H700 L730 262 H840" fill="none" stroke="#2a2a2a" stroke-width="4"/>
   <circle cx="840" cy="262" r="7" fill="none" stroke="#686868" stroke-width="3"/>
-  <g transform="translate(84 45) scale(0.205)">
-    <defs>
-      <clipPath id="icon-clip"><circle cx="512" cy="512" r="462"/></clipPath>
-      <linearGradient id="mond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4d6f7"/><stop offset="1" stop-color="#a7acee"/></linearGradient>
-    </defs>
-    <g clip-path="url(#icon-clip)">
-      <rect width="1024" height="1024" fill="#1b1928"/>
-      <g fill="#d9dcf5">
-        <circle cx="330" cy="160" r="5"/><circle cx="585" cy="165" r="4"/><circle cx="632" cy="218" r="6"/><circle cx="738" cy="272" r="4"/>
-        <circle cx="148" cy="327" r="4"/><circle cx="715" cy="326" r="6"/><circle cx="860" cy="432" r="4"/><circle cx="455" cy="96" r="3"/>
-        <path d="M235 228 L241 245 L258 251 L241 257 L235 274 L229 257 L212 251 L229 245 Z"/>
-        <path d="M690 126 L694 136 L704 140 L694 144 L690 154 L686 144 L676 140 L686 136 Z"/>
-        <path d="M175 390 L179 398 L187 402 L179 406 L175 414 L171 406 L163 402 L171 398 Z"/>
-        <path d="M846 318 L850 327 L859 331 L850 335 L846 344 L842 335 L833 331 L842 327 Z"/>
-      </g>
-      <path d="M801 193 L806 204 L817 209 L806 214 L801 225 L796 214 L785 209 L796 204 Z" fill="#cba6f7"/>
-      <path d="M339 267 L343 276 L352 280 L343 284 L339 293 L335 284 L326 280 L335 276 Z" fill="#cba6f7" opacity="0.8"/>
-      <circle cx="508" cy="690" r="350" fill="url(#mond)"/>
-      <polygon points="60,900 300,548 385,660 340,1024 60,1024" fill="#5b5e6c"/>
-      <polygon points="300,548 250,640 300,640 230,760 330,700 340,1024 200,1024 120,820" fill="#3f4251"/>
-      <polygon points="300,548 330,600 325,640 385,660" fill="#6d7080"/>
-      <polygon points="640,650 740,598 900,760 970,900 970,1024 700,1024" fill="#5b5e6c"/>
-      <polygon points="740,598 760,665 730,660 800,740 780,780 900,760 970,900 970,1024 860,1024" fill="#3f4251"/>
-      <polygon points="128,1024 212,856 324,734 394,652 416,516 512,388 610,466 646,648 706,734 812,856 900,1024" fill="#c3c7f2"/>
-      <polygon points="142,1024 222,862 332,742 404,656 428,522 512,404 598,476 634,654 696,742 802,862 886,1024" fill="#262840"/>
-      <polygon points="512,404 598,476 634,654 580,600 512,500" fill="#3a3d5c"/>
-      <polygon points="512,404 428,522 404,656 445,600 512,500" fill="#2f3250"/>
-      <polygon points="445,600 512,500 580,600 512,712" fill="#11132a"/>
-      <polygon points="452,612 512,590 572,612 512,700" fill="#2d3052"/>
-      <polygon points="512,590 572,612 512,700" fill="#363a5e"/>
-      <polygon points="404,656 445,600 512,712 512,1024 332,742" fill="#202238"/>
-      <polygon points="634,654 580,600 512,712 512,1024 696,742" fill="#2b2e48"/>
-      <polygon points="332,742 222,862 142,1024 330,1024 420,880" fill="#2c2f47"/>
-      <polygon points="696,742 802,862 886,1024 694,1024 604,880" fill="#34374f"/>
-      <polygon points="332,742 420,880 512,1024 330,1024" fill="#191b2e"/>
-      <polygon points="696,742 604,880 512,1024 694,1024" fill="#23253c"/>
-    </g>
-    <circle cx="512" cy="512" r="470" fill="none" stroke="#cba6f7" stroke-width="22"/>
-  </g>
-  <line x1="322" y1="78" x2="322" y2="222" stroke="#2a2a2a" stroke-width="3"/>
-  <text x="352" y="146" font-family="Atkinson Hyperlegible, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#e6e6e6">ZEN-ZER0-<tspan fill="#cba6f7">NULL</tspan></text>
-  <text x="356" y="188" font-family="Atkinson Hyperlegible, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#a0a0a0">Knowledge should be accessible to everyone.</text>
-  <text x="356" y="218" font-family="Atkinson Hyperlegible, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#a0a0a0">No matter how we think, learn or perceive the world.</text>
+  <text x="72" y="146" font-family="Atkinson Hyperlegible, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#e6e6e6">ZEN-ZER0-<tspan fill="#cba6f7">NULL</tspan></text>
+  <text x="76" y="188" font-family="Atkinson Hyperlegible, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#a0a0a0">Knowledge should be accessible to everyone.</text>
+  <text x="76" y="218" font-family="Atkinson Hyperlegible, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#a0a0a0">No matter how we think, learn or perceive the world.</text>
 </svg>

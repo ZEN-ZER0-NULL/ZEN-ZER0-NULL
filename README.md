@@ -18,8 +18,8 @@ With the help of artificial intelligence, scientific findings and freely availab
 
 | Project | What it is about | |
 | --- | --- | --- |
-| **[0 to Hero](https://github.com/ZEN-ZER0-NULL/zerotohero-Electronics)** | A free, interactive electronics course for complete beginners. Small steps, cheat sheets, few distractions. First campaign: a smart doorbell. Currently in German. | [Open the course](https://zen-zer0-null.github.io/zerotohero-Electronics/) |
-| **[Linux to Hero](https://github.com/ZEN-ZER0-NULL/zerotohero-linux)** | A free course for the Linux certifications LPIC-1, LPIC-2 and LPIC-3 Security. Simulated terminal in the browser, tasks on your own VM, boss fights, practice exams and spaced repetition. LPIC-1 complete, LPIC-2 in progress. Currently in German. | [Open the course](https://zen-zer0-null.github.io/zerotohero-linux/) |
+| **[0 to Hero – Electronics](https://github.com/ZEN-ZER0-NULL/zerotohero-Electronics)** | A free, interactive electronics course for complete beginners. Small steps, cheat sheets, few distractions. Two campaigns: a smart doorbell and a driving robot. Currently in German. | [Open the course](https://zen-zer0-null.github.io/zerotohero-Electronics/) |
+| **[0 to Hero – Linux](https://github.com/ZEN-ZER0-NULL/zerotohero-linux)** | A free course for the Linux certifications LPIC-1, LPIC-2 and LPIC-3 Security. Simulated terminal in the browser, tasks on your own VM, boss fights, practice exams and spaced repetition. LPIC-1 complete, LPIC-2 in progress. Currently in German. | [Open the course](https://zen-zer0-null.github.io/zerotohero-linux/) |
 | **[ANXIETY.OS](https://github.com/ZEN-ZER0-NULL/ANXIETY.OS)** | Free in-browser support for moments of acute anxiety, based on cognitive behavioural therapy. One step per screen, everything by tapping, works offline, nothing is stored. Draft, not yet reviewed by professionals. Currently in German. | [Open the app](https://zen-zer0-null.github.io/ANXIETY.OS/) |
 
 ## My motivation
